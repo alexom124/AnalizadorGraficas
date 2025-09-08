@@ -1,0 +1,19 @@
+import java.time.LocalDateTime;
+
+public class DataPoint {
+    private LocalDateTime dateTime;
+    private double value;
+
+    public DataPoint(LocalDateTime dateTime, double value) {
+        this.dateTime=dateTime;
+        this.value=value;
+    }
+
+    public LocalDateTime getDateTime() {
+        return dateTime;
+    }
+
+    public double getValue(){
+        return value;
+    }
+}
